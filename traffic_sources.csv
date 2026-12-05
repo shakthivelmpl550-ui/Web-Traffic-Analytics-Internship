@@ -1,0 +1,9 @@
+id,source_group,source_name,medium,cost_type
+1,1,Organic search,organic,unpaid
+2,1,Paid search,cpc,paid
+3,1,Social,social,unpaid
+4,1,Email,email,owned
+5,1,Referral,referral,unpaid
+6,1,Direct,(none),unpaid
+7,1,Display,banner,paid
+8,1,Affiliate,affiliate,paid

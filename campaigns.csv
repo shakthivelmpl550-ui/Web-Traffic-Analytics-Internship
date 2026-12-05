@@ -1,0 +1,6 @@
+id,campaign_group,campaign_name,objective,daily_budget
+1,1,spring_launch,acquisition,120
+2,1,summer_sale,conversion,160
+3,1,retargeting,conversion,200
+4,1,brand_awareness,awareness,240
+5,1,partner_push,acquisition,280

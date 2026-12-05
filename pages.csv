@@ -1,0 +1,11 @@
+id,page_group,path,page_type
+1,1,/,home
+2,1,/features,product
+3,1,/pricing,product
+4,1,/blog,content
+5,1,/blog/guide,content
+6,1,/docs,docs
+7,1,/signup,conversion
+8,1,/contact,support
+9,1,/about,company
+10,1,/login,account
